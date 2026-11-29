@@ -1,0 +1,12 @@
+# 🗄️ Temporada 4: Bases de datos con Python
+
+Las Tiendas PyHero de la Temporada 3 se mudan del Excel a una base de datos, con **SQLite**.
+SQLite ya viene con Python (`import sqlite3`): no instalas nada y toda la base vive en un solo archivo `.db`.
+
+| Episodio | Tema | Carpeta |
+| --- | --- | --- |
+| 1 | Tu primera base de datos: tablas, `CREATE TABLE`, `INSERT` y `commit` | [`episodio-1-primera-base`](episodio-1-primera-base) |
+
+Cada carpeta trae el código del video, listo para correr, y la misión resuelta.
+
+> 💡 ¿Quieres ver tu base como una tabla, con el mouse? Abre el `.db` con [DB Browser for SQLite](https://sqlitebrowser.org/) (gratis).

@@ -40,6 +40,12 @@ En cada carpeta:
 | 3 | Del Excel al mapa: un pin por cada fila, con su color según las ventas | [`temporada-3-mapas/episodio-3-excel-al-mapa`](temporada-3-mapas/episodio-3-excel-al-mapa) |
 | 4 | Boss final: mapa de calor y capas que se prenden y apagan | [`temporada-3-mapas/episodio-4-mapa-de-calor`](temporada-3-mapas/episodio-4-mapa-de-calor) |
 
+## Temporada 4: Bases de datos
+
+| Episodio | Tema | Carpeta |
+| --- | --- | --- |
+| 1 | Tu primera base de datos: tablas, `CREATE TABLE`, `INSERT` y `commit` | [`temporada-4-bases-de-datos/episodio-1-primera-base`](temporada-4-bases-de-datos/episodio-1-primera-base) |
+
 ## Proyectos
 
 Proyectos completos y funcionales que puedes adaptar a tu trabajo:
