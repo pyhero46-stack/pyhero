@@ -6,6 +6,7 @@ SQLite ya viene con Python (`import sqlite3`): no instalas nada y toda la base v
 | Episodio | Tema | Carpeta |
 | --- | --- | --- |
 | 1 | Tu primera base de datos: tablas, `CREATE TABLE`, `INSERT` y `commit` | [`episodio-1-primera-base`](episodio-1-primera-base) |
+| 2 | Guardar y leer muchos datos: tuplas, huecos `?`, `executemany` y un `for` para leer | [`episodio-2-muchos-datos`](episodio-2-muchos-datos) |
 
 Cada carpeta trae el código del video, listo para correr, y la misión resuelta.
 
