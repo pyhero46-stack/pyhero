@@ -46,6 +46,7 @@ En cada carpeta:
 | --- | --- | --- |
 | 1 | Tu primera base de datos: tablas, `CREATE TABLE`, `INSERT` y `commit` | [`temporada-4-bases-de-datos/episodio-1-primera-base`](temporada-4-bases-de-datos/episodio-1-primera-base) |
 | 2 | Guardar y leer muchos datos: tuplas, huecos `?`, `executemany` y un `for` para leer | [`temporada-4-bases-de-datos/episodio-2-muchos-datos`](temporada-4-bases-de-datos/episodio-2-muchos-datos) |
+| 3 | Pregúntale a tu base: `WHERE`, `ORDER BY`, `LIMIT`, `UPDATE` y `DELETE` (con copia de respaldo) | [`temporada-4-bases-de-datos/episodio-3-preguntale-a-tu-base`](temporada-4-bases-de-datos/episodio-3-preguntale-a-tu-base) |
 
 ## Proyectos
 
