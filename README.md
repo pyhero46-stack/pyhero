@@ -58,6 +58,12 @@ En cada carpeta:
 | 3 | Sprites, monedas y choques: `image.load`, `blit`, `random.randint`, `colliderect` y el marcador | [`temporada-5-pygame/episodio-3-sprites-y-monedas`](temporada-5-pygame/episodio-3-sprites-y-monedas) |
 | 4 | Boss final, tu propio juego: una lista de bugs, sonidos, vidas, GAME OVER y `reiniciar()` | [`temporada-5-pygame/episodio-4-tu-propio-juego`](temporada-5-pygame/episodio-4-tu-propio-juego) |
 
+## Temporada 6: Proyecto final (el Centro de Mando PyHero)
+
+| Episodio | Tema | Carpeta |
+| --- | --- | --- |
+| 1 | El plan y el menú: `input()`, el loop `while corriendo`, una función por opción y el ranking desde la base | [`temporada-6-proyecto-final/episodio-1-el-menu`](temporada-6-proyecto-final/episodio-1-el-menu) |
+
 ## Proyectos
 
 Proyectos completos y funcionales que puedes adaptar a tu trabajo:
@@ -70,7 +76,7 @@ Proyectos completos y funcionales que puedes adaptar a tu trabajo:
 
 1. Instala **Python 3** desde [python.org](https://www.python.org/downloads/). En Windows, marca la casilla **"Add Python to PATH"**.
 2. Descarga este repositorio: botón verde **Code → Download ZIP**, y descomprímelo.
-3. Instala las librerías (solo hacen falta para el Nivel 5, las Temporadas 2 a 5 y los proyectos):
+3. Instala las librerías (solo hacen falta para el Nivel 5, las Temporadas 2 a 6 y los proyectos):
 
    ```bash
    pip install -r requirements.txt

@@ -1,0 +1,24 @@
+# 🕹️ Temporada 6: Proyecto final, el Centro de Mando PyHero
+
+El proyecto final del curso: **un solo programa** que maneja las 10 Tiendas PyHero de las Temporadas 3 y 4, con un
+menú en la terminal. Junta todo lo que aprendiste: `input` e `if` (Niveles 1 y 2), un loop (Nivel 3), funciones
+(Nivel 4), Pandas (Nivel 5), gráficas (Temporada 2), mapas (Temporada 3) y bases de datos (Temporada 4).
+
+```text
+=== CENTRO DE MANDO PYHERO ===
+1. Ranking de tiendas
+2. Registrar una venta
+3. Gráfica de ventas
+4. Mapa de tiendas
+5. Reporte completo
+0. Salir
+```
+
+Cada episodio le agrega opciones al menú. La base de datos `pyhero.db` (la del Boss de la Temporada 4) viene en
+la carpeta de cada episodio.
+
+| Episodio | Tema | Carpeta |
+| --- | --- | --- |
+| 1 | El plan y el menú: `input()`, el loop `while corriendo`, una función por opción y el ranking desde la base | [`episodio-1-el-menu`](episodio-1-el-menu) |
+
+Cada carpeta trae el código del video, listo para correr, y la misión resuelta.
