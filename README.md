@@ -56,6 +56,7 @@ En cada carpeta:
 | 1 | Tu primera ventana: el game loop, los eventos y `pygame.QUIT` | [`temporada-5-pygame/episodio-1-primera-ventana`](temporada-5-pygame/episodio-1-primera-ventana) |
 | 2 | Dibujar y mover: coordenadas, `Rect`, `draw.rect`/`draw.circle` y las flechas | [`temporada-5-pygame/episodio-2-dibujar-y-mover`](temporada-5-pygame/episodio-2-dibujar-y-mover) |
 | 3 | Sprites, monedas y choques: `image.load`, `blit`, `random.randint`, `colliderect` y el marcador | [`temporada-5-pygame/episodio-3-sprites-y-monedas`](temporada-5-pygame/episodio-3-sprites-y-monedas) |
+| 4 | Boss final, tu propio juego: una lista de bugs, sonidos, vidas, GAME OVER y `reiniciar()` | [`temporada-5-pygame/episodio-4-tu-propio-juego`](temporada-5-pygame/episodio-4-tu-propio-juego) |
 
 ## Proyectos
 

@@ -21,5 +21,6 @@ falla.
 | 1 | Tu primera ventana: el game loop, los eventos y `pygame.QUIT` | [`episodio-1-primera-ventana`](episodio-1-primera-ventana) |
 | 2 | Dibujar y mover: coordenadas, `Rect`, `draw.rect`/`draw.circle` y las flechas | [`episodio-2-dibujar-y-mover`](episodio-2-dibujar-y-mover) |
 | 3 | Sprites, monedas y choques: `image.load`, `blit`, `random.randint`, `colliderect` y el marcador | [`episodio-3-sprites-y-monedas`](episodio-3-sprites-y-monedas) |
+| 4 | Boss final, tu propio juego: una lista de bugs, sonidos, vidas, GAME OVER y `reiniciar()` | [`episodio-4-tu-propio-juego`](episodio-4-tu-propio-juego) |
 
 Cada carpeta trae el código del video, listo para correr, y la misión resuelta.
