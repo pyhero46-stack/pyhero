@@ -49,6 +49,12 @@ En cada carpeta:
 | 3 | Pregúntale a tu base: `WHERE`, `ORDER BY`, `LIMIT`, `UPDATE` y `DELETE` (con copia de respaldo) | [`temporada-4-bases-de-datos/episodio-3-preguntale-a-tu-base`](temporada-4-bases-de-datos/episodio-3-preguntale-a-tu-base) |
 | 4 | Boss final: el Reporte Automático: `to_sql`, `read_sql`, `GROUP BY` y del Excel a la base… y de vuelta a Excel con su gráfica | [`temporada-4-bases-de-datos/episodio-4-reporte-automatico`](temporada-4-bases-de-datos/episodio-4-reporte-automatico) |
 
+## Temporada 5: Tu propio videojuego (Pygame)
+
+| Episodio | Tema | Carpeta |
+| --- | --- | --- |
+| 1 | Tu primera ventana: el game loop, los eventos y `pygame.QUIT` | [`temporada-5-pygame/episodio-1-primera-ventana`](temporada-5-pygame/episodio-1-primera-ventana) |
+
 ## Proyectos
 
 Proyectos completos y funcionales que puedes adaptar a tu trabajo:
@@ -61,7 +67,7 @@ Proyectos completos y funcionales que puedes adaptar a tu trabajo:
 
 1. Instala **Python 3** desde [python.org](https://www.python.org/downloads/). En Windows, marca la casilla **"Add Python to PATH"**.
 2. Descarga este repositorio: botón verde **Code → Download ZIP**, y descomprímelo.
-3. Instala las librerías (solo hacen falta para el Nivel 5, las Temporadas 2 y 3 y los proyectos):
+3. Instala las librerías (solo hacen falta para el Nivel 5, las Temporadas 2 a 5 y los proyectos):
 
    ```bash
    pip install -r requirements.txt
