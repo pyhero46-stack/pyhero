@@ -19,5 +19,6 @@ falla.
 | Episodio | Tema | Carpeta |
 | --- | --- | --- |
 | 1 | Tu primera ventana: el game loop, los eventos y `pygame.QUIT` | [`episodio-1-primera-ventana`](episodio-1-primera-ventana) |
+| 2 | Dibujar y mover: coordenadas, `Rect`, `draw.rect`/`draw.circle` y las flechas | [`episodio-2-dibujar-y-mover`](episodio-2-dibujar-y-mover) |
 
 Cada carpeta trae el código del video, listo para correr, y la misión resuelta.
