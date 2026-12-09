@@ -64,6 +64,7 @@ En cada carpeta:
 | --- | --- | --- |
 | 1 | El plan y el menú: `input()`, el loop `while corriendo`, una función por opción y el ranking desde la base | [`temporada-6-proyecto-final/episodio-1-el-menu`](temporada-6-proyecto-final/episodio-1-el-menu) |
 | 2 | Registrar una venta: `int(input(...))`, `UPDATE ... SET ventas = ventas + ?`, `commit()` y `try/except` para el usuario travieso | [`temporada-6-proyecto-final/episodio-2-registrar-venta`](temporada-6-proyecto-final/episodio-2-registrar-venta) |
+| 3 | Gráfica y mapa desde la base: `pd.read_sql`, gráfica de barras, mapa de Folium que se abre solo con `webbrowser.open` y la carpeta `reporte/` con `os.makedirs` | [`temporada-6-proyecto-final/episodio-3-grafica-y-mapa`](temporada-6-proyecto-final/episodio-3-grafica-y-mapa) |
 
 ## Proyectos
 
