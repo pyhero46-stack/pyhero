@@ -20,5 +20,6 @@ la carpeta de cada episodio.
 | Episodio | Tema | Carpeta |
 | --- | --- | --- |
 | 1 | El plan y el menú: `input()`, el loop `while corriendo`, una función por opción y el ranking desde la base | [`episodio-1-el-menu`](episodio-1-el-menu) |
+| 2 | Registrar una venta: `int(input(...))`, `UPDATE ... SET ventas = ventas + ?`, `commit()` y `try/except` para el usuario travieso | [`episodio-2-registrar-venta`](episodio-2-registrar-venta) |
 
 Cada carpeta trae el código del video, listo para correr, y la misión resuelta.
