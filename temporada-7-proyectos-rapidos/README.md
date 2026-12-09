@@ -12,5 +12,6 @@ pip install requests
 | Episodio | Tema | Carpeta |
 | --- | --- | --- |
 | 1 | El clima con una API: `requests.get` con `params` y `timeout`, `.json()`, un diccionario adentro de otro y `try/except` para cuando no hay internet | [`episodio-1-clima-api`](episodio-1-clima-api) |
+| 2 | El dólar hoy: la API de Frankfurter, `float(input(...))`, dos `except` y `:,.2f` para los decimales infinitos | [`episodio-2-dolar-hoy`](episodio-2-dolar-hoy) |
 
 Cada carpeta trae el código del video, listo para correr, y la misión resuelta.
