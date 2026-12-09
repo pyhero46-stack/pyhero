@@ -3,6 +3,7 @@ reporte_final.xlsx
 gastos_altos.xlsx
 mapa_sucursales.html
 reporte/
+reporte_*/
 
 # Python
 __pycache__/
