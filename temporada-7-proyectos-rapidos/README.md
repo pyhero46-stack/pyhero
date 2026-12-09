@@ -1,0 +1,16 @@
+# 🌐 Temporada 7: Proyectos rápidos, Python que habla con internet
+
+Un proyecto completo en cada episodio, de los que se arman en una sola sentada: Python que le pregunta cosas a
+internet, que saca datos de páginas web y que manda correos. Todo **gratis y sin clave**.
+
+Antes de empezar, instala la librería para hablar con internet:
+
+```bash
+pip install requests
+```
+
+| Episodio | Tema | Carpeta |
+| --- | --- | --- |
+| 1 | El clima con una API: `requests.get` con `params` y `timeout`, `.json()`, un diccionario adentro de otro y `try/except` para cuando no hay internet | [`episodio-1-clima-api`](episodio-1-clima-api) |
+
+Cada carpeta trae el código del video, listo para correr, y la misión resuelta.

@@ -67,6 +67,14 @@ En cada carpeta:
 | 3 | Gráfica y mapa desde la base: `pd.read_sql`, gráfica de barras, mapa de Folium que se abre solo con `webbrowser.open` y la carpeta `reporte/` con `os.makedirs` | [`temporada-6-proyecto-final/episodio-3-grafica-y-mapa`](temporada-6-proyecto-final/episodio-3-grafica-y-mapa) |
 | 4 | El reporte completo (Boss final): un Excel de dos hojas con `pd.ExcelWriter`, la gráfica y el mapa en una carpeta con la fecha (`datetime.now().strftime`) y la opción Descanso con tu juego | [`temporada-6-proyecto-final/episodio-4-reporte-completo`](temporada-6-proyecto-final/episodio-4-reporte-completo) |
 
+## Temporada 7: Proyectos rápidos (Python que habla con internet)
+
+Antes de empezar: `pip install requests`.
+
+| Episodio | Tema | Carpeta |
+| --- | --- | --- |
+| 1 | El clima con una API: `requests.get` con `params` y `timeout`, `.json()`, un diccionario adentro de otro y `try/except` para cuando no hay internet | [`temporada-7-proyectos-rapidos/episodio-1-clima-api`](temporada-7-proyectos-rapidos/episodio-1-clima-api) |
+
 ## Proyectos
 
 Proyectos completos y funcionales que puedes adaptar a tu trabajo:
@@ -79,7 +87,7 @@ Proyectos completos y funcionales que puedes adaptar a tu trabajo:
 
 1. Instala **Python 3** desde [python.org](https://www.python.org/downloads/). En Windows, marca la casilla **"Add Python to PATH"**.
 2. Descarga este repositorio: botón verde **Code → Download ZIP**, y descomprímelo.
-3. Instala las librerías (solo hacen falta para el Nivel 5, las Temporadas 2 a 6 y los proyectos):
+3. Instala las librerías (solo hacen falta para el Nivel 5, las Temporadas 2 a 7 y los proyectos):
 
    ```bash
    pip install -r requirements.txt

@@ -3,3 +3,4 @@ openpyxl
 folium
 matplotlib
 pygame-ce
+requests
