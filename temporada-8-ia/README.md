@@ -1,0 +1,22 @@
+# 🤖 Temporada 8: La IA como tu compañera de programación
+
+Una IA que corre **en tu computadora**, gratis, sin clave y sin mandar tus datos a nadie: [Ollama](https://ollama.com).
+Le hablas desde Python con el mismo `requests` de la Temporada 7. La idea de toda la temporada: la IA te ayuda
+muchísimo… pero se equivoca. **Tú revisas.**
+
+Antes de empezar:
+
+1. Instala Ollama desde [ollama.com/download](https://ollama.com/download) (Windows, Mac o Linux).
+2. Baja el modelo del curso (pesa unos 2 GB; corre en cualquier PC con 8 GB de RAM, aunque no tenga tarjeta de video):
+
+```bash
+ollama pull qwen2.5:3b
+```
+
+3. Si no lo tienes: `pip install requests`.
+
+| Episodio | Tema | Carpeta |
+| --- | --- | --- |
+| 1 | Tu IA local desde Python: `requests.post` a Ollama con `json=`, `"stream": False`, `["response"]`; la IA no conoce tus datos y se equivoca al comparar: las cuentas las hace Python (SQL) y las palabras, la IA | [`episodio-1-ia-local`](episodio-1-ia-local) |
+
+Cada carpeta trae el código del video, listo para correr, y la misión resuelta.

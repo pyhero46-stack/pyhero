@@ -78,6 +78,15 @@ Antes de empezar: `pip install requests` (para el scraping, `pip install beautif
 | 3 | Scraping de frases: `BeautifulSoup`, `select` y `select_one` con clases, las 100 frases a Excel y un `while` que sigue el botón "Next" | [`temporada-7-proyectos-rapidos/episodio-3-scraping-frases`](temporada-7-proyectos-rapidos/episodio-3-scraping-frases) |
 | 4 | Manda tu reporte por correo: `smtplib` y `EmailMessage` con el Excel adjunto, un servidor de prueba en tu PC, Gmail con contraseña de aplicación y la contraseña fuera del código con `os.environ` | [`temporada-7-proyectos-rapidos/episodio-4-correo-reporte`](temporada-7-proyectos-rapidos/episodio-4-correo-reporte) |
 
+## Temporada 8: La IA como tu compañera de programación
+
+Tu propia IA, gratis y en tu computadora, con [Ollama](https://ollama.com). Antes: instala Ollama y `ollama pull qwen2.5:3b`.
+Más detalles en [`temporada-8-ia`](temporada-8-ia).
+
+| Episodio | Tema | Carpeta |
+| --- | --- | --- |
+| 1 | Tu IA local desde Python: `requests.post` a Ollama con `json=`, `"stream": False`, `["response"]`; la IA no conoce tus datos y se equivoca al comparar: las cuentas las hace Python (SQL) y las palabras, la IA | [`temporada-8-ia/episodio-1-ia-local`](temporada-8-ia/episodio-1-ia-local) |
+
 ## Proyectos
 
 Proyectos completos y funcionales que puedes adaptar a tu trabajo:
