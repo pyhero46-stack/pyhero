@@ -88,6 +88,7 @@ Más detalles en [`temporada-8-ia`](temporada-8-ia).
 | 1 | Tu IA local desde Python: `requests.post` a Ollama con `json=`, `"stream": False`, `["response"]`; la IA no conoce tus datos y se equivoca al comparar: las cuentas las hace Python (SQL) y las palabras, la IA | [`temporada-8-ia/episodio-1-ia-local`](temporada-8-ia/episodio-1-ia-local) |
 | 2 | Prompts que sí funcionan: rol + datos + formato, `temperature`, las 100 frases de la T7 clasificadas a Excel; la IA contesta el JSON envuelto en ```` ```json ```` y `json.loads` truena: `"format": "json"` y `try/except` | [`temporada-8-ia/episodio-2-prompts`](temporada-8-ia/episodio-2-prompts) |
 | 3 | La IA como copiloto: pedirle una función (`re.search` saca el código), que te explique un error real, y probar todo con `assert`; su función truena y al "arreglarla" esconde el error: el arreglo lo escribes tú | [`temporada-8-ia/episodio-3-copiloto`](temporada-8-ia/episodio-3-copiloto) |
+| 4 | Boss final, el asistente del Centro de Mando: le preguntas en español, la IA escribe el SQL, Python lo corre y la IA lo explica; la IA escribe un `DELETE` que borra 6 tiendas: dos candados (solo `SELECT` y la base en solo lectura, `mode=ro`) | [`temporada-8-ia/episodio-4-asistente`](temporada-8-ia/episodio-4-asistente) |
 
 ## Proyectos
 
