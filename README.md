@@ -69,13 +69,14 @@ En cada carpeta:
 
 ## Temporada 7: Proyectos rápidos (Python que habla con internet)
 
-Antes de empezar: `pip install requests` (y para el scraping, `pip install beautifulsoup4`).
+Antes de empezar: `pip install requests` (para el scraping, `pip install beautifulsoup4`, y para el correo, `pip install aiosmtpd`).
 
 | Episodio | Tema | Carpeta |
 | --- | --- | --- |
 | 1 | El clima con una API: `requests.get` con `params` y `timeout`, `.json()`, un diccionario adentro de otro y `try/except` para cuando no hay internet | [`temporada-7-proyectos-rapidos/episodio-1-clima-api`](temporada-7-proyectos-rapidos/episodio-1-clima-api) |
 | 2 | El dólar hoy: la API de Frankfurter, `float(input(...))`, dos `except` y `:,.2f` para los decimales infinitos | [`temporada-7-proyectos-rapidos/episodio-2-dolar-hoy`](temporada-7-proyectos-rapidos/episodio-2-dolar-hoy) |
 | 3 | Scraping de frases: `BeautifulSoup`, `select` y `select_one` con clases, las 100 frases a Excel y un `while` que sigue el botón "Next" | [`temporada-7-proyectos-rapidos/episodio-3-scraping-frases`](temporada-7-proyectos-rapidos/episodio-3-scraping-frases) |
+| 4 | Manda tu reporte por correo: `smtplib` y `EmailMessage` con el Excel adjunto, un servidor de prueba en tu PC, Gmail con contraseña de aplicación y la contraseña fuera del código con `os.environ` | [`temporada-7-proyectos-rapidos/episodio-4-correo-reporte`](temporada-7-proyectos-rapidos/episodio-4-correo-reporte) |
 
 ## Proyectos
 
