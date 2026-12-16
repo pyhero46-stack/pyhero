@@ -1,0 +1,20 @@
+# 🗂️ Temporada 11: Automatiza tu oficina
+
+Cada fin de mes, las 10 Tiendas PyHero mandan su Excel de ventas a la oficina… y cada una le pone el nombre que
+se le ocurre (`ventas León NOV.xlsx`, `polanco final FINAL.xlsx`, `Reporte_Cancun (2).xlsx`). Alguien pasa la
+mañana ordenándolos, juntándolos, haciendo cartas y mandando el reporte. En esta temporada, **Python lo hace solo**.
+
+Antes de empezar:
+
+```bash
+pip install pandas openpyxl python-docx fpdf2
+```
+
+(pandas y openpyxl ya los tienes desde el [Nivel 5](../nivel-5-pandas-excel).)
+
+| Episodio | Tema | Carpeta |
+| --- | --- | --- |
+| 1 | Ordena tus archivos: `pathlib` (`Path`, `glob`, `stem`, `suffix`), un simulacro antes de mover nada y `shutil.move`; el Boss es el Archivo Devorador (dos archivos con el mismo nombre nuevo: `shutil.move` pisa el primero sin avisar), que se arregla con `if destino.exists()` | [`episodio-1-ordena-archivos`](episodio-1-ordena-archivos) |
+
+Los Excel de las tiendas son datos de ejemplo: las ventas de cada día de noviembre, que suman lo mismo que
+`pyhero.db` de la [Temporada 6](../temporada-6-proyecto-final) (total: $4,190,000).

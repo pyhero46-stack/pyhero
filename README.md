@@ -115,6 +115,15 @@ Todo en [`temporada-10-web`](temporada-10-web).
 | 3 | Registrar ventas: un formulario (`<form method="post">`), GET y POST, `request.form` y un `UPDATE` a la base; el Boss es la venta doble (F5 reenvía el formulario y cuenta la venta dos veces), que se arregla con `redirect(url_for(...))` | [`temporada-10-web/episodio-3-formulario`](temporada-10-web/episodio-3-formulario) |
 | 4 | Gráfica, mapa y buscador: la gráfica de la T6 en `static/` (con `matplotlib.use("Agg")`), el mapa de Folium como página y un buscador con `request.args`; el Boss final es el Hacker del Formulario (inyección SQL con `' OR '1'='1`), que se arregla con los `?` de siempre | [`temporada-10-web/episodio-4-grafica-mapa-buscador`](temporada-10-web/episodio-4-grafica-mapa-buscador) |
 
+## Temporada 11: Automatiza tu oficina
+
+Python hace solo el trabajo de oficina: ordena archivos, junta Excel, hace cartas en Word y PDF y manda el reporte
+por correo. Instala lo que falta con `pip install python-docx fpdf2`. Todo en [`temporada-11-oficina`](temporada-11-oficina).
+
+| Episodio | Tema | Carpeta |
+| --- | --- | --- |
+| 1 | Ordena tus archivos: `pathlib` (`Path`, `glob`, `stem`, `suffix`), un simulacro antes de mover nada y `shutil.move`; el Boss es el Archivo Devorador (dos archivos con el mismo nombre nuevo: `shutil.move` pisa el primero sin avisar), que se arregla con `if destino.exists()` | [`temporada-11-oficina/episodio-1-ordena-archivos`](temporada-11-oficina/episodio-1-ordena-archivos) |
+
 ## Proyectos
 
 Proyectos completos y funcionales que puedes adaptar a tu trabajo:
