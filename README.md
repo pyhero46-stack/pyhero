@@ -124,6 +124,7 @@ por correo. Instala lo que falta con `pip install python-docx fpdf2`. Todo en [`
 | --- | --- | --- |
 | 1 | Ordena tus archivos: `pathlib` (`Path`, `glob`, `stem`, `suffix`), un simulacro antes de mover nada y `shutil.move`; el Boss es el Archivo Devorador (dos archivos con el mismo nombre nuevo: `shutil.move` pisa el primero sin avisar), que se arregla con `if destino.exists()` | [`temporada-11-oficina/episodio-1-ordena-archivos`](temporada-11-oficina/episodio-1-ordena-archivos) |
 | 2 | Junta 10 Excel en uno: `pd.read_excel` en un `for`, `pd.concat`, el resumen con `groupby` y un Excel de dos hojas con formato (`ExcelWriter` y openpyxl); el Boss es el Excel que se Come a Sí Mismo (guardado en la misma carpeta, el total crece cada vez que lo corres), que se arregla guardando en `reporte/` | [`temporada-11-oficina/episodio-2-junta-excel`](temporada-11-oficina/episodio-2-junta-excel) |
+| 3 | Cartas en Word y constancias en PDF: una carta por tienda con una plantilla de Word (`python-docx`, huecos `{{tienda}}`, `{{ventas}}` y `{{lugar}}`) y una constancia en PDF (`fpdf2`); el Boss es el Formato Fantasma (`parrafo.text = …` borra las negritas y el color), que se arregla cambiando el texto pedazo por pedazo (`parrafo.runs`) | [`temporada-11-oficina/episodio-3-cartas-y-pdf`](temporada-11-oficina/episodio-3-cartas-y-pdf) |
 
 ## Proyectos
 
