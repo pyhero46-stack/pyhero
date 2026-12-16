@@ -14,3 +14,10 @@ venv/
 # Excel abierto / temporales
 ~$*
 .DS_Store
+
+# Lo que crean los compiladores (Temporada 9)
+*.class
+*.exe
+*.o
+bin/
+obj/

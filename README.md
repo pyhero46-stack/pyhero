@@ -90,6 +90,16 @@ Más detalles en [`temporada-8-ia`](temporada-8-ia).
 | 3 | La IA como copiloto: pedirle una función (`re.search` saca el código), que te explique un error real, y probar todo con `assert`; su función truena y al "arreglarla" esconde el error: el arreglo lo escribes tú | [`temporada-8-ia/episodio-3-copiloto`](temporada-8-ia/episodio-3-copiloto) |
 | 4 | Boss final, el asistente del Centro de Mando: le preguntas en español, la IA escribe el SQL, Python lo corre y la IA lo explica; la IA escribe un `DELETE` que borra 6 tiendas: dos candados (solo `SELECT` y la base en solo lectura, `mode=ro`) | [`temporada-8-ia/episodio-4-asistente`](temporada-8-ia/episodio-4-asistente) |
 
+## Temporada 9: El mismo programa en 5 lenguajes
+
+El mismo programa en Python, JavaScript, C#, Java y C: cuánto cuesta escribirlo, qué tan rápido corre y qué tan
+robusto es. Antes: instala Node.js, el .NET SDK, un JDK y GCC. Más detalles en
+[`temporada-9-lenguajes`](temporada-9-lenguajes).
+
+| Episodio | Tema | Carpeta |
+| --- | --- | --- |
+| 1 | Hola mundo en 5 lenguajes: compilar contra interpretar, tipos, llaves y punto y coma; con la edad entre comillas, C#, Java y C se quejan al compilar, Python truena al correr y JavaScript dice que 15 + 5 = 155 | [`temporada-9-lenguajes/episodio-1-hola-mundo`](temporada-9-lenguajes/episodio-1-hola-mundo) |
+
 ## Proyectos
 
 Proyectos completos y funcionales que puedes adaptar a tu trabajo:
