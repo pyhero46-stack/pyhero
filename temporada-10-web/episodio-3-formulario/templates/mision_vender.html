@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Registrar una venta</title>
+  <link rel="stylesheet" href="/static/estilo.css">
+</head>
+<body>
+  <h1>Registrar una venta</h1>
+  {% if error %}
+  <p class="error">⚠ {{ error }}</p>
+  {% endif %}
+  <form method="post">
+    <p>
+      <label>Tienda:</label>
+      <select name="tienda">
+        {% for nombre, ventas in tiendas %}
+        <option>{{ nombre }}</option>
+        {% endfor %}
+      </select>
+    </p>
+    <p>
+      <label>Venta: $</label>
+      <input name="venta" placeholder="50000">
+    </p>
+    <button>Registrar</button>
+  </form>
+  <p><a href="/">← Regresar al ranking</a></p>
+</body>
+</html>

@@ -17,5 +17,6 @@ servidor, **Ctrl + C** en la terminal.
 | --- | --- | --- |
 | 1 | Tu primera página web: qué es un servidor, una ruta y un puerto; `@app.route("/")` y el ranking de las tiendas en el navegador; el Boss es el servidor que no se entera de tus cambios (sin `debug=True`) | [`episodio-1-primera-pagina`](episodio-1-primera-pagina) |
 | 2 | Plantillas y tablas: `render_template`, la carpeta `templates/`, `{{ }}` y `{% for %}` para la tabla del ranking, el estilo en `static/` y una página por tienda (`/tienda/León`); el Boss es la tienda que no existe (`/tienda/Oaxaca` → 500), que se arregla con una página 404 | [`episodio-2-plantillas`](episodio-2-plantillas) |
+| 3 | Registrar ventas: un formulario (`<form method="post">`), GET y POST, `request.form` y un `UPDATE` a la base; el Boss es la venta doble (F5 reenvía el formulario y cuenta la venta dos veces), que se arregla con `redirect(url_for(...))` | [`episodio-3-formulario`](episodio-3-formulario) |
 
 Cada carpeta trae el código del video, listo para correr, su copia de `pyhero.db` y la misión resuelta.
