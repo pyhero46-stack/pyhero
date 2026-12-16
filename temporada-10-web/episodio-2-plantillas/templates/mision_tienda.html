@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>{{ nombre }}</title>
+  <link rel="stylesheet" href="/static/estilo.css">
+</head>
+<body>
+  <h1>{{ nombre }}</h1>
+  <p>Ciudad: {{ ciudad }}</p>
+  <p>Ventas: ${{ "{:,}".format(ventas) }}</p>
+  <p>Clientes: {{ "{:,}".format(clientes) }}</p>
+  <p><a href="/">← Regresar al ranking</a></p>
+</body>
+</html>

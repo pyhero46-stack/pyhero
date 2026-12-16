@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Centro de Mando PyHero</title>
+  <link rel="stylesheet" href="/static/estilo.css">
+</head>
+<body>
+  <h1>Centro de Mando PyHero</h1>
+  <table>
+    <tr><th>#</th><th>Tienda</th><th>Ventas</th></tr>
+    {% for nombre, ventas in tiendas %}
+    <tr>
+      <td>{{ loop.index }}</td>
+      <td><a href="/tienda/{{ nombre.replace('Tienda PyHero ', '') }}">{{ nombre }}</a></td>
+      <td>${{ "{:,}".format(ventas) }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+</body>
+</html>

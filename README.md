@@ -111,6 +111,7 @@ Todo en [`temporada-10-web`](temporada-10-web).
 | Episodio | Tema | Carpeta |
 | --- | --- | --- |
 | 1 | Tu primera página web: qué es un servidor, una ruta y un puerto; `@app.route("/")` y el ranking de las tiendas en el navegador; el Boss es el servidor que no se entera de tus cambios (sin `debug=True`) | [`temporada-10-web/episodio-1-primera-pagina`](temporada-10-web/episodio-1-primera-pagina) |
+| 2 | Plantillas y tablas: `render_template`, la carpeta `templates/`, `{{ }}` y `{% for %}` para la tabla del ranking, el estilo en `static/` y una página por tienda (`/tienda/León`); el Boss es la tienda que no existe (`/tienda/Oaxaca` → 500), que se arregla con una página 404 | [`temporada-10-web/episodio-2-plantillas`](temporada-10-web/episodio-2-plantillas) |
 
 ## Proyectos
 
