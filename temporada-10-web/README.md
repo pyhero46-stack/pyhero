@@ -1,0 +1,20 @@
+# 🌐 Temporada 10: Tu Centro de Mando en la web
+
+El Centro de Mando de la [Temporada 6](../temporada-6-proyecto-final) era un menú en la terminal. Aquí lo
+convertimos en una **página web** que abres en tu navegador, hecha con **Flask**: la misma base `pyhero.db`, las
+mismas 10 Tiendas PyHero, pero ahora con tablas, botones y formularios.
+
+Antes de empezar:
+
+```bash
+pip install flask
+```
+
+Cómo se corre cada episodio: `python app.py` y abres **http://127.0.0.1:5000** en tu navegador. Para apagar el
+servidor, **Ctrl + C** en la terminal.
+
+| Episodio | Tema | Carpeta |
+| --- | --- | --- |
+| 1 | Tu primera página web: qué es un servidor, una ruta y un puerto; `@app.route("/")` y el ranking de las tiendas en el navegador; el Boss es el servidor que no se entera de tus cambios (sin `debug=True`) | [`episodio-1-primera-pagina`](episodio-1-primera-pagina) |
+
+Cada carpeta trae el código del video, listo para correr, su copia de `pyhero.db` y la misión resuelta.

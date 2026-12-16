@@ -103,6 +103,15 @@ robusto es. Antes: instala Node.js, el .NET SDK, un JDK y GCC. Más detalles en
 | 3 | ¿Qué tan robusto es? `"mil"` donde va un número, `10 / 0`, el sexto de una lista de 3 y `2147483647 + 1` en los 5: Python, C# y Java truenan con un mensaje claro, JavaScript sigue con `NaN`, `Infinity` y `undefined`, y C sigue con basura o se cierra en silencio; el Boss es el número que da la vuelta (`-2147483648`) | [`temporada-9-lenguajes/episodio-3-robustez`](temporada-9-lenguajes/episodio-3-robustez) |
 | 4 | ¿Cuál elijo? La tabla final de la temporada en Python (líneas, pasos, carrera y qué pasa si algo sale mal), para qué sirve cada lenguaje y el Boss del Fanático que contesta "Python" para todo; se arregla con un diccionario de proyectos | [`temporada-9-lenguajes/episodio-4-cual-elijo`](temporada-9-lenguajes/episodio-4-cual-elijo) |
 
+## Temporada 10: Tu Centro de Mando en la web (Flask)
+
+El Centro de Mando de la Temporada 6, convertido en una página web con Flask. Instala Flask con `pip install flask`.
+Todo en [`temporada-10-web`](temporada-10-web).
+
+| Episodio | Tema | Carpeta |
+| --- | --- | --- |
+| 1 | Tu primera página web: qué es un servidor, una ruta y un puerto; `@app.route("/")` y el ranking de las tiendas en el navegador; el Boss es el servidor que no se entera de tus cambios (sin `debug=True`) | [`temporada-10-web/episodio-1-primera-pagina`](temporada-10-web/episodio-1-primera-pagina) |
+
 ## Proyectos
 
 Proyectos completos y funcionales que puedes adaptar a tu trabajo:

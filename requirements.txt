@@ -6,3 +6,4 @@ pygame-ce
 requests
 beautifulsoup4
 aiosmtpd
+flask
