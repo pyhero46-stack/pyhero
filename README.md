@@ -99,6 +99,7 @@ robusto es. Antes: instala Node.js, el .NET SDK, un JDK y GCC. Más detalles en
 | Episodio | Tema | Carpeta |
 | --- | --- | --- |
 | 1 | Hola mundo en 5 lenguajes: compilar contra interpretar, tipos, llaves y punto y coma; con la edad entre comillas, C#, Java y C se quejan al compilar, Python truena al correr y JavaScript dice que 15 + 5 = 155 | [`temporada-9-lenguajes/episodio-1-hola-mundo`](temporada-9-lenguajes/episodio-1-hola-mundo) |
+| 2 | La carrera de velocidad: los primos menores que 2,000,000 en los 5, cronometrados por dentro, 5 corridas y la mediana (Python 10.78 s; JavaScript, Java y C 0.25 s; C# 0.34 s); el Boss mide con un reloj de afuera | [`temporada-9-lenguajes/episodio-2-carrera`](temporada-9-lenguajes/episodio-2-carrera) |
 
 ## Proyectos
 
