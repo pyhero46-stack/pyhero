@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Buscar tiendas</title>
+  <link rel="stylesheet" href="/static/estilo.css">
+</head>
+<body>
+  <h1>Buscar tiendas por ciudad</h1>
+  <nav>
+    <a href="/">🏆 Ranking</a>
+    <a href="/vender">➕ Registrar venta</a>
+    <a href="/grafica">📊 Gráfica</a>
+    <a href="/mapa">🗺️ Mapa</a>
+    <a href="/buscar">🔎 Buscar</a>
+  </nav>
+  <form>
+    <p>
+      <label>Ciudad:</label>
+      <input name="ciudad" value="{{ ciudad }}" placeholder="León">
+      <button>Buscar</button>
+    </p>
+  </form>
+  {% if ciudad %}
+  <p>{{ tiendas|length }} tienda(s) en "{{ ciudad }}":</p>
+  <table>
+    <tr><th>Tienda</th><th>Ciudad</th><th>Ventas</th></tr>
+    {% for nombre, ciudad_tienda, ventas in tiendas %}
+    <tr><td>{{ nombre }}</td><td>{{ ciudad_tienda }}</td><td>${{ "{:,}".format(ventas) }}</td></tr>
+    {% endfor %}
+  </table>
+  {% endif %}
+</body>
+</html>

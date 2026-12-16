@@ -113,6 +113,7 @@ Todo en [`temporada-10-web`](temporada-10-web).
 | 1 | Tu primera página web: qué es un servidor, una ruta y un puerto; `@app.route("/")` y el ranking de las tiendas en el navegador; el Boss es el servidor que no se entera de tus cambios (sin `debug=True`) | [`temporada-10-web/episodio-1-primera-pagina`](temporada-10-web/episodio-1-primera-pagina) |
 | 2 | Plantillas y tablas: `render_template`, la carpeta `templates/`, `{{ }}` y `{% for %}` para la tabla del ranking, el estilo en `static/` y una página por tienda (`/tienda/León`); el Boss es la tienda que no existe (`/tienda/Oaxaca` → 500), que se arregla con una página 404 | [`temporada-10-web/episodio-2-plantillas`](temporada-10-web/episodio-2-plantillas) |
 | 3 | Registrar ventas: un formulario (`<form method="post">`), GET y POST, `request.form` y un `UPDATE` a la base; el Boss es la venta doble (F5 reenvía el formulario y cuenta la venta dos veces), que se arregla con `redirect(url_for(...))` | [`temporada-10-web/episodio-3-formulario`](temporada-10-web/episodio-3-formulario) |
+| 4 | Gráfica, mapa y buscador: la gráfica de la T6 en `static/` (con `matplotlib.use("Agg")`), el mapa de Folium como página y un buscador con `request.args`; el Boss final es el Hacker del Formulario (inyección SQL con `' OR '1'='1`), que se arregla con los `?` de siempre | [`temporada-10-web/episodio-4-grafica-mapa-buscador`](temporada-10-web/episodio-4-grafica-mapa-buscador) |
 
 ## Proyectos
 
