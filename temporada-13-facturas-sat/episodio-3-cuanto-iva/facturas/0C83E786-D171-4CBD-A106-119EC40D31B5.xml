@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Factura de EJEMPLO para el curso PyHero: RFC, nombres, UUID y sellos inventados. No tiene validez fiscal. -->
+<cfdi:Comprobante xmlns:cfdi="http://www.sat.gob.mx/cfd/4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Version="4.0" Serie="A" Folio="69579" Fecha="2026-01-16T09:27:32" FormaPago="03" NoCertificado="00001000000500000001" SubTotal="1595.55" Moneda="MXN" Total="1850.83" TipoDeComprobante="I" Exportacion="01" MetodoPago="PUE" LugarExpedicion="06700" Sello="SELLO_DE_EJEMPLO" Certificado="CERTIFICADO_DE_EJEMPLO">
+  <cfdi:Emisor Rfc="PHF150302K21" Nombre="PAPELERIA LA HOJA FELIZ" RegimenFiscal="601"/>
+  <cfdi:Receptor Rfc="TPY200115AB1" Nombre="TIENDAS PYHERO" DomicilioFiscalReceptor="06000" RegimenFiscalReceptor="601" UsoCFDI="G03"/>
+  <cfdi:Conceptos>
+    <cfdi:Concepto ClaveProdServ="44122011" Cantidad="3" ClaveUnidad="H87" Descripcion="Folders tamaño carta 50" ValorUnitario="143.78" Importe="431.34" ObjetoImp="02">
+      <cfdi:Impuestos>
+        <cfdi:Traslados>
+          <cfdi:Traslado Base="431.34" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="69.01"/>
+        </cfdi:Traslados>
+      </cfdi:Impuestos>
+    </cfdi:Concepto>
+    <cfdi:Concepto ClaveProdServ="44121615" Cantidad="4" ClaveUnidad="H87" Descripcion="Engrapadora" ValorUnitario="175.91" Importe="703.64" ObjetoImp="02">
+      <cfdi:Impuestos>
+        <cfdi:Traslados>
+          <cfdi:Traslado Base="703.64" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="112.58"/>
+        </cfdi:Traslados>
+      </cfdi:Impuestos>
+    </cfdi:Concepto>
+    <cfdi:Concepto ClaveProdServ="44103105" Cantidad="1" ClaveUnidad="H87" Descripcion="Cartucho de tinta negra" ValorUnitario="460.57" Importe="460.57" ObjetoImp="02">
+      <cfdi:Impuestos>
+        <cfdi:Traslados>
+          <cfdi:Traslado Base="460.57" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="73.69"/>
+        </cfdi:Traslados>
+      </cfdi:Impuestos>
+    </cfdi:Concepto>
+  </cfdi:Conceptos>
+  <cfdi:Impuestos TotalImpuestosTrasladados="255.28">
+    <cfdi:Traslados>
+      <cfdi:Traslado Base="1595.55" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="255.28"/>
+    </cfdi:Traslados>
+  </cfdi:Impuestos>
+  <cfdi:Complemento>
+    <tfd:TimbreFiscalDigital xmlns:tfd="http://www.sat.gob.mx/TimbreFiscalDigital" Version="1.1" UUID="0C83E786-D171-4CBD-A106-119EC40D31B5" FechaTimbrado="2026-01-16T10:13:32" RfcProvCertif="PAC010101AB1" SelloCFD="SELLO_DE_EJEMPLO" NoCertificadoSAT="00001000000500000002" SelloSAT="SELLO_DE_EJEMPLO"/>
+  </cfdi:Complemento>
+</cfdi:Comprobante>

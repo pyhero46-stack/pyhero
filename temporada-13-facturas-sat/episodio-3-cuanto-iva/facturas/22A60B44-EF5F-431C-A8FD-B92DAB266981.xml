@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Factura de EJEMPLO para el curso PyHero: RFC, nombres, UUID y sellos inventados. No tiene validez fiscal. -->
+<cfdi:Comprobante xmlns:cfdi="http://www.sat.gob.mx/cfd/4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Version="4.0" Serie="A" Folio="41108" Fecha="2026-02-11T18:37:36" FormaPago="03" NoCertificado="00001000000500000001" SubTotal="748.29" Moneda="MXN" Total="868.02" TipoDeComprobante="I" Exportacion="01" MetodoPago="PUE" LugarExpedicion="06700" Sello="SELLO_DE_EJEMPLO" Certificado="CERTIFICADO_DE_EJEMPLO">
+  <cfdi:Emisor Rfc="PHF150302K21" Nombre="PAPELERIA LA HOJA FELIZ" RegimenFiscal="601"/>
+  <cfdi:Receptor Rfc="TPY200115AB1" Nombre="TIENDAS PYHERO" DomicilioFiscalReceptor="06000" RegimenFiscalReceptor="601" UsoCFDI="G03"/>
+  <cfdi:Conceptos>
+    <cfdi:Concepto ClaveProdServ="44121701" Cantidad="4" ClaveUnidad="H87" Descripcion="Caja de plumas 12 piezas" ValorUnitario="77.64" Importe="310.56" ObjetoImp="02">
+      <cfdi:Impuestos>
+        <cfdi:Traslados>
+          <cfdi:Traslado Base="310.56" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="49.69"/>
+        </cfdi:Traslados>
+      </cfdi:Impuestos>
+    </cfdi:Concepto>
+    <cfdi:Concepto ClaveProdServ="44121615" Cantidad="3" ClaveUnidad="H87" Descripcion="Engrapadora" ValorUnitario="145.91" Importe="437.73" ObjetoImp="02">
+      <cfdi:Impuestos>
+        <cfdi:Traslados>
+          <cfdi:Traslado Base="437.73" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="70.04"/>
+        </cfdi:Traslados>
+      </cfdi:Impuestos>
+    </cfdi:Concepto>
+  </cfdi:Conceptos>
+  <cfdi:Impuestos TotalImpuestosTrasladados="119.73">
+    <cfdi:Traslados>
+      <cfdi:Traslado Base="748.29" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="119.73"/>
+    </cfdi:Traslados>
+  </cfdi:Impuestos>
+  <cfdi:Complemento>
+    <tfd:TimbreFiscalDigital xmlns:tfd="http://www.sat.gob.mx/TimbreFiscalDigital" Version="1.1" UUID="22A60B44-EF5F-431C-A8FD-B92DAB266981" FechaTimbrado="2026-02-11T19:15:36" RfcProvCertif="PAC010101AB1" SelloCFD="SELLO_DE_EJEMPLO" NoCertificadoSAT="00001000000500000002" SelloSAT="SELLO_DE_EJEMPLO"/>
+  </cfdi:Complemento>
+</cfdi:Comprobante>
