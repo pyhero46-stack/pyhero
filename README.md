@@ -136,6 +136,7 @@ falta con `pip install scikit-learn`. Todo en [`temporada-12-machine-learning`](
 | --- | --- | --- |
 | 1 | Tu primera predicción: la gráfica de puntos, `LinearRegression`, `fit` para aprender y `predict` para predecir; el Boss es la Dimensión Perdida (con un solo corchete la `X` no es una tabla y `fit` truena con `ValueError`), que se arregla con doble corchete | [`temporada-12-machine-learning/episodio-1-primera-prediccion`](temporada-12-machine-learning/episodio-1-primera-prediccion) |
 | 2 | ¿Qué tan bueno es tu modelo?: `train_test_split` (días para aprender y para el examen), `score` y `mean_absolute_error`, y el árbol de decisión; el Boss es el Modelo Tramposo (un árbol sin límite saca 0.99 con lo que ya vio y 0.65 en el examen: sobreajuste), que se arregla con `max_depth` y calificando siempre con datos nuevos | [`temporada-12-machine-learning/episodio-2-que-tan-bueno`](temporada-12-machine-learning/episodio-2-que-tan-bueno) |
+| 3 | ¿Será día récord?: clasificar (sí o no) con `LogisticRegression`, `predict_proba` y `stratify`; el Boss es el Modelo Flojo (95% de aciertos, pero de 43 días récord atrapó 0), que se descubre con la matriz de confusión y se arregla con `class_weight="balanced"` | [`temporada-12-machine-learning/episodio-3-dia-record`](temporada-12-machine-learning/episodio-3-dia-record) |
 
 ## Proyectos
 
