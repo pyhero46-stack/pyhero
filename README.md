@@ -127,6 +127,15 @@ por correo. Instala lo que falta con `pip install python-docx fpdf2`. Todo en [`
 | 3 | Cartas en Word y constancias en PDF: una carta por tienda con una plantilla de Word (`python-docx`, huecos `{{tienda}}`, `{{ventas}}` y `{{lugar}}`) y una constancia en PDF (`fpdf2`); el Boss es el Formato Fantasma (`parrafo.text = …` borra las negritas y el color), que se arregla cambiando el texto pedazo por pedazo (`parrafo.runs`) | [`temporada-11-oficina/episodio-3-cartas-y-pdf`](temporada-11-oficina/episodio-3-cartas-y-pdf) |
 | 4 | El robot de la oficina (Boss final): `robot.py` ordena, junta, hace un reporte en PDF con la gráfica (`plt.savefig` + `pdf.image`) y lo manda por correo con el PDF adjunto; el Programador de tareas de Windows lo arranca el día 1 de cada mes. El Boss es el Robot Perdido (con rutas relativas, arrancado desde `C:\Windows\System32` no encuentra ningún reporte), que se arregla con `CARPETA = Path(__file__).parent` | [`temporada-11-oficina/episodio-4-robot-oficina`](temporada-11-oficina/episodio-4-robot-oficina) |
 
+## Temporada 12: Machine learning básico
+
+Python aprende de las ventas de enero a noviembre y predice las de diciembre, con scikit-learn. Instala lo que
+falta con `pip install scikit-learn`. Todo en [`temporada-12-machine-learning`](temporada-12-machine-learning).
+
+| Episodio | Tema | Carpeta |
+| --- | --- | --- |
+| 1 | Tu primera predicción: la gráfica de puntos, `LinearRegression`, `fit` para aprender y `predict` para predecir; el Boss es la Dimensión Perdida (con un solo corchete la `X` no es una tabla y `fit` truena con `ValueError`), que se arregla con doble corchete | [`temporada-12-machine-learning/episodio-1-primera-prediccion`](temporada-12-machine-learning/episodio-1-primera-prediccion) |
+
 ## Proyectos
 
 Proyectos completos y funcionales que puedes adaptar a tu trabajo:
