@@ -147,6 +147,7 @@ nuevo. Las facturas son de ejemplo (datos inventados). Todo en [`temporada-13-fa
 | Episodio | Tema | Carpeta |
 | --- | --- | --- |
 | 1 | Abre tu primera factura: qué es un XML, `ET.parse`, `getroot` y `get`, y las partes de un CFDI; el Boss es el Namespace Invisible (`find("Emisor")` da `None`), que se arregla con el diccionario `ns` | [`temporada-13-facturas-sat/episodio-1-primera-factura`](temporada-13-facturas-sat/episodio-1-primera-factura) |
+| 2 | Todas tus facturas en un Excel: `Path.glob`, un diccionario por factura, `float` para sumar y `to_excel`; el Boss es la Factura Gemela (120 facturas pero 119 UUID: la misma factura bajada dos veces, "(1).xml"), que se arregla con `drop_duplicates("UUID")` | [`temporada-13-facturas-sat/episodio-2-facturas-a-excel`](temporada-13-facturas-sat/episodio-2-facturas-a-excel) |
 
 ## Proyectos
 
