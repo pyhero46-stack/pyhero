@@ -139,6 +139,15 @@ falta con `pip install scikit-learn`. Todo en [`temporada-12-machine-learning`](
 | 3 | ¿Será día récord?: clasificar (sí o no) con `LogisticRegression`, `predict_proba` y `stratify`; el Boss es el Modelo Flojo (95% de aciertos, pero de 43 días récord atrapó 0), que se descubre con la matriz de confusión y se arregla con `class_weight="balanced"` | [`temporada-12-machine-learning/episodio-3-dia-record`](temporada-12-machine-learning/episodio-3-dia-record) |
 | 4 | El pronóstico de diciembre (Boss final): `get_dummies` para las 10 tiendas, `RandomForestRegressor` contra la recta, la tabla del futuro con `date_range` y `merge(how="cross")`, y `joblib.dump`/`joblib.load`; el Boss es el Espía del Futuro (con los clientes saca 0.96… pero ese dato no existe antes del día) | [`temporada-12-machine-learning/episodio-4-pronostico-diciembre`](temporada-12-machine-learning/episodio-4-pronostico-diciembre) |
 
+## Temporada 13: Facturas del SAT
+
+Python lee los XML de tus facturas (CFDI), los junta en un Excel y saca tus gastos y tu IVA, sin instalar nada
+nuevo. Las facturas son de ejemplo (datos inventados). Todo en [`temporada-13-facturas-sat`](temporada-13-facturas-sat).
+
+| Episodio | Tema | Carpeta |
+| --- | --- | --- |
+| 1 | Abre tu primera factura: qué es un XML, `ET.parse`, `getroot` y `get`, y las partes de un CFDI; el Boss es el Namespace Invisible (`find("Emisor")` da `None`), que se arregla con el diccionario `ns` | [`temporada-13-facturas-sat/episodio-1-primera-factura`](temporada-13-facturas-sat/episodio-1-primera-factura) |
+
 ## Proyectos
 
 Proyectos completos y funcionales que puedes adaptar a tu trabajo:

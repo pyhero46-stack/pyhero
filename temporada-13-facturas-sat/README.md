@@ -1,0 +1,16 @@
+# 🧾 Temporada 13: Facturas del SAT
+
+Llegan las facturas de los gastos de las Tiendas PyHero: los XML que se bajan del portal del SAT. El jefe pregunta:
+**"¿cuánto gastamos este año? ¿cuánto IVA pagamos?"**. En esta temporada, Python abre los XML, los junta en un
+Excel y saca las cuentas.
+
+No hay que instalar nada nuevo: `xml.etree.ElementTree` viene con Python, y pandas, openpyxl y matplotlib ya los
+tienes desde el [Nivel 5](../nivel-5-pandas-excel) y la [Temporada 2](../temporada-2-graficas).
+
+> ⚠️ Las facturas de estas carpetas son **DE EJEMPLO**: tienen la forma de un CFDI 4.0, pero los RFC, nombres, UUID y
+> sellos son inventados y **no tienen validez fiscal** (cada XML lo dice en un comentario). Con tus facturas de
+> verdad, el código es el mismo.
+
+| Episodio | Tema | Carpeta |
+| --- | --- | --- |
+| 1 | Abre tu primera factura: qué es un XML, `ET.parse`, `getroot` y `get`, y las partes de un CFDI (Emisor, Receptor, Conceptos, Impuestos y el Timbre con el UUID); el Boss es el Namespace Invisible (`find("Emisor")` da `None` y truena con `AttributeError`), que se arregla con el diccionario `ns` | [`episodio-1-primera-factura`](episodio-1-primera-factura) |

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Factura de EJEMPLO para el curso PyHero: RFC, nombres, UUID y sellos inventados. No tiene validez fiscal. -->
+<cfdi:Comprobante xmlns:cfdi="http://www.sat.gob.mx/cfd/4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Version="4.0" Serie="A" Folio="66221" Fecha="2026-03-05T09:24:19" FormaPago="03" NoCertificado="00001000000500000001" SubTotal="999.00" Moneda="MXN" Total="1158.84" TipoDeComprobante="I" Exportacion="01" MetodoPago="PUE" LugarExpedicion="64000" Sello="SELLO_DE_EJEMPLO" Certificado="CERTIFICADO_DE_EJEMPLO">
+  <cfdi:Emisor Rfc="IVN180911Q35" Nombre="INTERNET VELOZ DEL NORTE" RegimenFiscal="601"/>
+  <cfdi:Receptor Rfc="TPY200115AB1" Nombre="TIENDAS PYHERO" DomicilioFiscalReceptor="06000" RegimenFiscalReceptor="601" UsoCFDI="G03"/>
+  <cfdi:Conceptos>
+    <cfdi:Concepto ClaveProdServ="81161700" Cantidad="1" ClaveUnidad="H87" Descripcion="Internet 500 Mbps" ValorUnitario="999.00" Importe="999.00" ObjetoImp="02">
+      <cfdi:Impuestos>
+        <cfdi:Traslados>
+          <cfdi:Traslado Base="999.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="159.84"/>
+        </cfdi:Traslados>
+      </cfdi:Impuestos>
+    </cfdi:Concepto>
+  </cfdi:Conceptos>
+  <cfdi:Impuestos TotalImpuestosTrasladados="159.84">
+    <cfdi:Traslados>
+      <cfdi:Traslado Base="999.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="159.84"/>
+    </cfdi:Traslados>
+  </cfdi:Impuestos>
+  <cfdi:Complemento>
+    <tfd:TimbreFiscalDigital xmlns:tfd="http://www.sat.gob.mx/TimbreFiscalDigital" Version="1.1" UUID="43710BAF-2CB8-4EFC-9814-B53F2FEC4275" FechaTimbrado="2026-03-05T09:54:19" RfcProvCertif="PAC010101AB1" SelloCFD="SELLO_DE_EJEMPLO" NoCertificadoSAT="00001000000500000002" SelloSAT="SELLO_DE_EJEMPLO"/>
+  </cfdi:Complemento>
+</cfdi:Comprobante>
